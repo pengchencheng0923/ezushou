@@ -1,0 +1,5 @@
+{
+  "name": "e 助手",
+  "description": "A modern, interactive dashboard for visualizing and managing Party building work data, including meeting compliance, fee payments, member development, and committee information. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
